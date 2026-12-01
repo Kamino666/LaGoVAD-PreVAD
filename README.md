@@ -99,6 +99,8 @@ Please download it and place it in the `data` directory.
 
 Raw videos are not included due to the restrictions from the data sources. If you need them, please contact us via email.
 
+> The first author's previous school email isn’t working anymore. Check my arXiv page for my up-to-date email address. Also apply via this URL: [ModelScope for raw videos](https://www.modelscope.cn/datasets/Kamino/PreVAD-raw)
+
 If you are interested in the code we used to build this dataset, please refer to the `data_download` folder.
 
 ### Test Datasets
